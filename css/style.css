@@ -333,6 +333,10 @@ body {
 }
 
 /* To-Do List */
+.todo-card {
+    overflow: visible;
+}
+
 .todo-input-container {
     display: flex;
     gap: 0.5rem;
@@ -342,6 +346,7 @@ body {
 
 .todo-input-container input {
     flex: 1;
+    min-width: 0;
     padding: 0.85rem 1rem;
     border: 2px solid var(--border);
     border-radius: 12px;
@@ -349,6 +354,11 @@ body {
     color: var(--text-primary);
     font-size: 1rem;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#addTodoBtn {
+    min-width: 70px;
+    flex-shrink: 0;
 }
 
 .todo-input-container input:focus {
